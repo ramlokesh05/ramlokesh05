@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://raw.githack.com/ramlokesh05/ramlokesh05/main/flow.html"><img src="./tide/hero.svg" width="100%" alt="Ram Lokesh — DevOps and cloud engineering. Open interactive portfolio"/></a>
+<a href="https://raw.githack.com/ramlokesh05/ramlokesh05/main/orbit.html"><img src="./tide/hero.svg" width="100%" alt="Ram Lokesh — DevOps and cloud engineering. Open interactive portfolio"/></a>
 </p>
 
 <p align="center">
@@ -7,12 +7,12 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/ramlokesh05/forkline"><img src="./flow/project0.svg" width="100%" alt="Forkline — Blue-green deployments, Automated smoke tests, Prometheus and Grafana"/></a><a href="https://devopslearn.vercel.app"><img src="./flow/project1.svg" width="100%" alt="DevOps AI — Hands-on container labs, CI/CD pipeline practice, Docker and Kubernetes"/></a>
-<a href="https://ramlokesh.me/#projects"><img src="./flow/project2.svg" width="100%" alt="Expense Tracker — Spending by category, Monthly budget tracking, Automated bill reminders"/></a><a href="https://ramlokesh.me/#projects"><img src="./flow/project3.svg" width="100%" alt="University Management — Student records, Object-oriented C++, File-based storage"/></a>
+<a href="https://github.com/ramlokesh05/forkline"><img src="./orbit/project0.svg" width="50%" alt="Forkline — Blue-green deployments, Automated smoke tests, Prometheus and Grafana"/></a><a href="https://devopslearn.vercel.app"><img src="./orbit/project1.svg" width="50%" alt="DevOps AI — Hands-on container labs, CI/CD pipeline practice, Docker and Kubernetes"/></a><br/>
+<a href="https://ramlokesh.me/#projects"><img src="./orbit/project2.svg" width="50%" alt="Expense Tracker — Spending by category, Monthly budget tracking, Automated bill reminders"/></a><a href="https://ramlokesh.me/#projects"><img src="./orbit/project3.svg" width="50%" alt="University Management — Student records, Object-oriented C++, File-based storage"/></a>
 </p>
 
 <p align="center">
-<img src="./flow/loop.svg" width="100%" alt="DevOps"/>
+<img src="./orbit/pair.svg" width="100%" alt="Cloud data transfers and a continuous DevOps delivery loop"/>
 <img src="./pulse/kit.svg" width="100%" alt="Cloud — AWS, Azure, GCP. DevOps — Git, GitHub Actions, Jenkins, Maven, Docker, Docker Compose, Kubernetes, Helm, Terraform, Ansible, Linux, Bash, Nginx, Prometheus, Grafana"/>
 </p>
 
