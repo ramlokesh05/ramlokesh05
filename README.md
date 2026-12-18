@@ -1,14 +1,10 @@
-<a href="https://ramlokesh.me"><img src="./assets/studio-hero.svg" width="100%" alt="Ram Lokesh — Cloud architecture, DevOps and backend systems. Available for opportunities."/></a>
+<a href="https://ramlokesh.me"><img src="./assets/field-hero.svg" width="100%" alt="Ram Lokesh — Cloud, DevOps and backend systems"/></a>
 
 [Portfolio ↗](https://ramlokesh.me)　/　[LinkedIn ↗](https://linkedin.com/in/karri-lokesh)　/　[Email ↗](mailto:karrilokesh2006@gmail.com)
 
-<br/>
-
 I'm a Computer Science Engineering student at Lovely Professional University, graduating in 2027. I work on cloud infrastructure, automated delivery pipelines and backend systems, with an interest in making complex engineering workflows easier to use.
 
-<br/>
-
-<img src="./assets/studio-work.svg" width="100%" alt="Selected work — Systems in motion"/>
+## Selected work / 01—04
 
 ### 01 — Forkline
 
@@ -56,9 +52,7 @@ A C++ application for enrollment, grades, persistent binary records and report g
 
 [Portfolio ↗](https://ramlokesh.me/#projects)
 
-<br/>
-
-## 02 / Toolkit
+## Toolkit
 
 **Infrastructure** — Azure, AWS, GCP, OCI, Docker, Kubernetes, Jenkins, Linux, GitHub Actions
 
@@ -66,7 +60,7 @@ A C++ application for enrollment, grades, persistent binary records and report g
 
 **Data** — MongoDB, PostgreSQL, MySQL, Redis
 
-<details><summary>03 / Credentials — six certifications</summary>
+<details><summary>Credentials / six certifications</summary>
 
 
 
@@ -85,11 +79,9 @@ A C++ application for enrollment, grades, persistent binary records and report g
 
 </details>
 
-<br/>
+## Activity
 
-## 04 / Activity
-
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramlokesh05&bg_color=101211&color=b8c9c0&line=b6ff9a&point=f2f4ef&area=true&hide_border=true)](https://github.com/ramlokesh05)
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramlokesh05&bg_color=151515&color=e9e7df&line=c9fa38&point=e9e7df&area=true&hide_border=true)](https://github.com/ramlokesh05)
 
 ---
 
