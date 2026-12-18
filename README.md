@@ -1,20 +1,18 @@
-<a href="https://ramlokesh.me"><img src="./assets/editorial-hero.svg" width="100%" alt="hero"/></a>
+<!-- Layout inspiration: Dhanush1376. Original SVG artwork; project UI illustrations are schematic. -->
+<a href="https://ramlokesh.me"><img src="./assets/studio-hero.svg" width="100%" alt="hero"/></a>
 
-<p align="center"><a href="https://ramlokesh.me"><img src="https://img.shields.io/badge/PORTFOLIO-bce86b?style=for-the-badge"/></a> <a href="https://linkedin.com/in/karri-lokesh"><img src="https://img.shields.io/badge/LINKEDIN-b8a8fa?style=for-the-badge"/></a> <a href="mailto:karrilokesh2006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-f5bb80?style=for-the-badge"/></a></p>
+<br/><br/>
 
-<img src="./assets/editorial-philosophy.svg" width="100%" alt="philosophy"/>
+<img src="./assets/studio-work.svg" width="100%" alt="work"/>
 
-## 02 / Selected work
+<p align="center"><a href="https://github.com/ramlokesh05/forkline"><img src="./assets/studio-project-0.svg" width="49%" alt="project-0"/></a>
+<a href="https://devopslearn.vercel.app"><img src="./assets/studio-project-1.svg" width="49%" alt="project-1"/></a></p>
+<p align="center"><a href="https://ramlokesh.me/#projects"><img src="./assets/studio-project-2.svg" width="49%" alt="project-2"/></a>
+<a href="https://ramlokesh.me/#projects"><img src="./assets/studio-project-3.svg" width="49%" alt="project-3"/></a></p>
 
-<p align="center"><a href="https://github.com/ramlokesh05/forkline"><img src="./assets/editorial-project-0.svg" width="49%" alt="project-0"/></a>
-<a href="https://devopslearn.vercel.app"><img src="./assets/editorial-project-1.svg" width="49%" alt="project-1"/></a></p>
+<br/>
 
-<p align="center"><a href="https://ramlokesh.me/#projects"><img src="./assets/editorial-project-2.svg" width="49%" alt="project-2"/></a>
-<a href="https://ramlokesh.me/#projects"><img src="./assets/editorial-project-3.svg" width="49%" alt="project-3"/></a></p>
-
-## 03 / The toolkit
-
-<p align="center"><img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,jenkins,linux,githubactions,cpp,py,java,c,ts,js,react,nodejs,express,spring,mongodb,postgres,mysql,redis,git&amp;perline=8" alt="Engineering toolkit"/></p>
+<img src="./assets/studio-toolkit.svg" width="100%" alt="toolkit"/>
 
 <details><summary>Credentials / six certifications</summary>
 
@@ -35,14 +33,10 @@
 
 </details>
 
-## Activity
+<br/><br/>
 
-[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramlokesh05&bg_color=151515&color=e9e7df&line=c9fa38&point=e9e7df&area=true&hide_border=true)](https://github.com/ramlokesh05)
+<img src="./assets/studio-marquee.svg" width="100%" alt="marquee"/>
 
----
+<a href="https://ramlokesh.me"><img src="./assets/studio-cta.svg" width="100%" alt="cta"/></a>
 
-**Always building. Always learning.**
-
-[ramlokesh.me ↗](https://ramlokesh.me)
-
-<!-- Layout inspiration: Dhanush1376; original project artwork. -->
+<p align="center"><sub><a href="https://ramlokesh.me">Portfolio</a> · <a href="https://linkedin.com/in/karri-lokesh">LinkedIn</a> · <a href="mailto:karrilokesh2006@gmail.com">Email</a></sub></p>
