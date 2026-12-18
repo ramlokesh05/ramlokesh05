@@ -14,7 +14,7 @@ header{view-timeline:--hero}header svg,#shore,#solarDisc,#titleArt{animation:cam
 @keyframes develop{from{clip-path:inset(15% 12%);transform:rotateX(15deg) translateY(10%) scale(.9)}to{clip-path:inset(0);transform:none}}
 @keyframes zoom{from{transform:scale(1.3) translateX(8%) rotate(5deg)}to{transform:none}}
 @keyframes slide{from{opacity:.1;transform:translateY(56px)}to{opacity:1;transform:none}}
-article{view-timeline:--card}article a,figure,.copy{animation:develop both linear;animation-timeline:--card;animation-range:entry 0% cover 48%}figure{animation-name:zoom}.copy{animation-name:slide}
+article{view-timeline:--card}article a,figure,.copy{animation:develop both linear;animation-timeline:--card;animation-range:entry 0% entry 38vh}figure{animation-name:zoom}.copy{animation-name:slide}
 .tags a,h1,h3,#archive>img{animation:slide linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
 @media(min-height:720px) and (min-width:900px){article{position:sticky;top:4vh}article a{height:78vh}article:nth-of-type(2){top:6vh}article:nth-of-type(3){top:8vh}article:nth-of-type(4){top:10vh}}
 }}
