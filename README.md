@@ -1,64 +1,20 @@
-<a href="https://ramlokesh.me"><img src="./assets/field-hero.svg" width="100%" alt="Ram Lokesh — Cloud, DevOps and backend systems"/></a>
+<a href="https://ramlokesh.me"><img src="./assets/editorial-hero.svg" width="100%" alt="hero"/></a>
 
-[Portfolio ↗](https://ramlokesh.me)　/　[LinkedIn ↗](https://linkedin.com/in/karri-lokesh)　/　[Email ↗](mailto:karrilokesh2006@gmail.com)
+<p align="center"><a href="https://ramlokesh.me"><img src="https://img.shields.io/badge/PORTFOLIO-bce86b?style=for-the-badge"/></a> <a href="https://linkedin.com/in/karri-lokesh"><img src="https://img.shields.io/badge/LINKEDIN-b8a8fa?style=for-the-badge"/></a> <a href="mailto:karrilokesh2006@gmail.com"><img src="https://img.shields.io/badge/EMAIL-f5bb80?style=for-the-badge"/></a></p>
 
-I'm a Computer Science Engineering student at Lovely Professional University, graduating in 2027. I work on cloud infrastructure, automated delivery pipelines and backend systems, with an interest in making complex engineering workflows easier to use.
+<img src="./assets/editorial-philosophy.svg" width="100%" alt="philosophy"/>
 
-## Selected work / 01—04
+## 02 / Selected work
 
-### 01 — Forkline
+<p align="center"><a href="https://github.com/ramlokesh05/forkline"><img src="./assets/editorial-project-0.svg" width="49%" alt="project-0"/></a>
+<a href="https://devopslearn.vercel.app"><img src="./assets/editorial-project-1.svg" width="49%" alt="project-1"/></a></p>
 
-**DevOps integration workspace** · In development
+<p align="center"><a href="https://ramlokesh.me/#projects"><img src="./assets/editorial-project-2.svg" width="49%" alt="project-2"/></a>
+<a href="https://ramlokesh.me/#projects"><img src="./assets/editorial-project-3.svg" width="49%" alt="project-3"/></a></p>
 
-Bringing repository activity, build results and infrastructure health into a single project workspace. Integrates Gitea, Forgejo, Jenkins, Prometheus and Grafana. Release controls are still in development.
+## 03 / The toolkit
 
-`React` `TypeScript` `Spring Boot` `Docker`
-
-[Explore source ↗](https://github.com/ramlokesh05/forkline)
-
----
-
-### 02 — DevOps AI
-
-**Interactive learning platform**
-
-AI-assisted lessons, practical container labs, a command playground, quizzes and progress tracking for students learning DevOps.
-
-`React` `Node.js` `Azure` `Jenkins`
-
-[Live experience ↗](https://devopslearn.vercel.app) · [Source ↗](https://github.com/ramlokesh05/DevOps-Learning-Portal-)
-
----
-
-### 03 — Expense Tracker
-
-**Finance & AI analytics**
-
-A responsive expense ledger with budgeting insights, MongoDB storage and JWT authentication.
-
-`React` `Express` `MongoDB`
-
-[Portfolio ↗](https://ramlokesh.me/#projects)
-
----
-
-### 04 — University Management
-
-**Academic records engine**
-
-A C++ application for enrollment, grades, persistent binary records and report generation.
-
-`C++` `OOP` `File I/O`
-
-[Portfolio ↗](https://ramlokesh.me/#projects)
-
-## Toolkit
-
-**Infrastructure** — Azure, AWS, GCP, OCI, Docker, Kubernetes, Jenkins, Linux, GitHub Actions
-
-**Development** — C++, Python, Java, C, TypeScript, JavaScript, React, Node.js, Express, Spring Boot
-
-**Data** — MongoDB, PostgreSQL, MySQL, Redis
+<p align="center"><img src="https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,jenkins,linux,githubactions,cpp,py,java,c,ts,js,react,nodejs,express,spring,mongodb,postgres,mysql,redis,git&amp;perline=8" alt="Engineering toolkit"/></p>
 
 <details><summary>Credentials / six certifications</summary>
 
@@ -88,3 +44,5 @@ A C++ application for enrollment, grades, persistent binary records and report g
 **Always building. Always learning.**
 
 [ramlokesh.me ↗](https://ramlokesh.me)
+
+<!-- Layout inspiration: Dhanush1376; original project artwork. -->
