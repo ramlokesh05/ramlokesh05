@@ -1,28 +1,74 @@
-<a href="https://ramlokesh.me"><img src="./assets/hero-v2.svg" width="100%" alt="Ram Lokesh — Cloud and DevOps Engineer"/></a>
+<a href="https://ramlokesh.me"><img src="./assets/studio-hero.svg" width="100%" alt="Ram Lokesh — Cloud architecture, DevOps and backend systems. Available for opportunities."/></a>
 
-<p align="center">
-<a href="https://ramlokesh.me"><img src="./assets/btn-portfolio-v2.svg" width="30%" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/karri-lokesh"><img src="./assets/btn-linkedin-v2.svg" width="30%" alt="LinkedIn"/></a>
-<a href="mailto:karrilokesh2006@gmail.com"><img src="./assets/btn-email-v2.svg" width="30%" alt="Email"/></a>
-</p>
+[Portfolio ↗](https://ramlokesh.me)　/　[LinkedIn ↗](https://linkedin.com/in/karri-lokesh)　/　[Email ↗](mailto:karrilokesh2006@gmail.com)
 
-<img src="./assets/focus-v2.svg" width="100%" alt="Driver brief — Cloud infrastructure, CI/CD automation and Kubernetes"/>
+<br/>
 
-<img src="./assets/race-telemetry.svg" width="100%" alt="Snapshot gauges: repositories, certifications and live projects"/>
+I'm a Computer Science Engineering student at Lovely Professional University, graduating in 2027. I work on cloud infrastructure, automated delivery pipelines and backend systems, with an interest in making complex engineering workflows easier to use.
 
-## 02 / SELECTED WORK — PROJECT GARAGE
+<br/>
 
-<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-0.svg" width="100%" alt="Forkline — DevOps integration workspace, in development"/></a>
+<img src="./assets/studio-work.svg" width="100%" alt="Selected work — Systems in motion"/>
 
-<a href="https://devopslearn.vercel.app"><img src="./assets/work-v2-1.svg" width="100%" alt="DevOps AI — AI-integrated learning portal"/></a>
+### 01 — Forkline
 
-<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-2.svg" width="100%" alt="Expense Tracker — Finance and AI analytics"/></a>
+**DevOps integration workspace** · In development
 
-<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-3.svg" width="100%" alt="University Management — C++ academic records engine"/></a>
+Bringing repository activity, build results and infrastructure health into a single project workspace. Integrates Gitea, Forgejo, Jenkins, Prometheus and Grafana. Release controls are still in development.
 
-<img src="./assets/stack-v2.svg" width="100%" alt="Technical toolkit — Cloud, DevOps, programming and full stack"/>
+`React` `TypeScript` `Spring Boot` `Docker`
 
-## 04 / TROPHY ROOM
+[Explore source ↗](https://github.com/ramlokesh05/forkline)
+
+---
+
+### 02 — DevOps AI
+
+**Interactive learning platform**
+
+AI-assisted lessons, practical container labs, a command playground, quizzes and progress tracking for students learning DevOps.
+
+`React` `Node.js` `Azure` `Jenkins`
+
+[Live experience ↗](https://devopslearn.vercel.app) · [Source ↗](https://github.com/ramlokesh05/DevOps-Learning-Portal-)
+
+---
+
+### 03 — Expense Tracker
+
+**Finance & AI analytics**
+
+A responsive expense ledger with budgeting insights, MongoDB storage and JWT authentication.
+
+`React` `Express` `MongoDB`
+
+[Portfolio ↗](https://ramlokesh.me/#projects)
+
+---
+
+### 04 — University Management
+
+**Academic records engine**
+
+A C++ application for enrollment, grades, persistent binary records and report generation.
+
+`C++` `OOP` `File I/O`
+
+[Portfolio ↗](https://ramlokesh.me/#projects)
+
+<br/>
+
+## 02 / Toolkit
+
+**Infrastructure** — Azure, AWS, GCP, OCI, Docker, Kubernetes, Jenkins, Linux, GitHub Actions
+
+**Development** — C++, Python, Java, C, TypeScript, JavaScript, React, Node.js, Express, Spring Boot
+
+**Data** — MongoDB, PostgreSQL, MySQL, Redis
+
+<details><summary>03 / Credentials — six certifications</summary>
+
+
 
 
 | ACHIEVEMENT | ISSUER |
@@ -35,16 +81,18 @@
 | 🏁 [DSA in C++](https://www.cipherschools.com/certificate/preview?id=68921d7dcec61f8eee566987) | Cipher Schools |
 
 
-## 05 / LIVE TELEMETRY
 
 
-<div align="center">
+</details>
 
-[![Activity](https://github-readme-activity-graph.vercel.app/graph?username=ramlokesh05&bg_color=101318&color=ff743c&line=58f5dd&point=ffcf38&area=true&hide_border=true)](https://github.com/ramlokesh05)
+<br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ramlokesh05&show_icons=true&hide_border=true&bg_color=101318&title_color=ff743c&text_color=e5e7eb&icon_color=58f5dd" alt="GitHub stats"/> <img width="49%" src="https://streak-stats.demolab.com?user=ramlokesh05&hide_border=true&background=101318&ring=FF572D&fire=FFCF38&currStreakLabel=58F5DD&sideLabels=FFFFFF&dates=AAAAAA&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak"/>
+## 04 / Activity
 
-</div>
+[![Contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=ramlokesh05&bg_color=101211&color=b8c9c0&line=b6ff9a&point=f2f4ef&area=true&hide_border=true)](https://github.com/ramlokesh05)
 
+---
 
-<a href="https://ramlokesh.me"><img src="./assets/cta-v2.svg" width="100%" alt="Next lap. New challenge. Visit my portfolio."/></a>
+**Always building. Always learning.**
+
+[ramlokesh.me ↗](https://ramlokesh.me)
