@@ -1,18 +1,15 @@
-<!-- Layout inspiration: Dhanush1376. Original SVG artwork; project UI illustrations are schematic. -->
-<a href="https://ramlokesh.me"><img src="./assets/studio-hero.svg" width="100%" alt="hero"/></a>
-
-<br/><br/>
-
-<img src="./assets/studio-work.svg" width="100%" alt="work"/>
-
-<p align="center"><a href="https://github.com/ramlokesh05/forkline"><img src="./assets/studio-project-0.svg" width="49%" alt="project-0"/></a>
-<a href="https://devopslearn.vercel.app"><img src="./assets/studio-project-1.svg" width="49%" alt="project-1"/></a></p>
-<p align="center"><a href="https://ramlokesh.me/#projects"><img src="./assets/studio-project-2.svg" width="49%" alt="project-2"/></a>
-<a href="https://ramlokesh.me/#projects"><img src="./assets/studio-project-3.svg" width="49%" alt="project-3"/></a></p>
+<!-- Original graphite/cobalt editorial design. Project images sourced from MY-PORTFOLIO. -->
+<a href="https://ramlokesh.me"><img src="./assets/index-hero.svg" width="100%" alt="Ram Lokesh — Cloud and DevOps engineer"/></a>
 
 <br/>
 
-<img src="./assets/studio-toolkit.svg" width="100%" alt="toolkit"/>
+<img src="./assets/index-work.svg" width="100%" alt="Selected work"/>
+
+<table><tr><td width="50%" valign="top"><a href="https://github.com/ramlokesh05/forkline"><img src="https://raw.githubusercontent.com/ramlokesh05/MY-PORTFOLIO/main/public/studio/mockups/forkline.webp" width="100%" alt="Forkline portfolio mockup"/></a><br/><sub>01 / SELECTED PROJECT</sub><h3><a href="https://github.com/ramlokesh05/forkline">Forkline ↗</a></h3>Repository & CI infrastructure health<br/><sub>React · TypeScript · Spring Boot · Docker</sub><br/><br/></td><td width="50%" valign="top"><a href="https://devopslearn.vercel.app"><img src="https://raw.githubusercontent.com/ramlokesh05/MY-PORTFOLIO/main/public/studio/mockups/devops.webp" width="100%" alt="DevOps AI portfolio mockup"/></a><br/><sub>02 / SELECTED PROJECT</sub><h3><a href="https://devopslearn.vercel.app">DevOps AI ↗</a></h3>AI-powered learning and container labs<br/><sub>React · Node.js · Azure · Jenkins</sub><br/><br/></td></tr><tr><td width="50%" valign="top"><a href="https://ramlokesh.me/#projects"><img src="https://raw.githubusercontent.com/ramlokesh05/MY-PORTFOLIO/main/public/studio/mockups/expenses.webp" width="100%" alt="Expense Tracker portfolio mockup"/></a><br/><sub>03 / SELECTED PROJECT</sub><h3><a href="https://ramlokesh.me/#projects">Expense Tracker ↗</a></h3>Personal finance and AI analytics<br/><sub>React · Express · MongoDB</sub><br/><br/></td><td width="50%" valign="top"><a href="https://ramlokesh.me/#projects"><img src="https://raw.githubusercontent.com/ramlokesh05/MY-PORTFOLIO/main/public/studio/mockups/university.webp" width="100%" alt="University Management portfolio mockup"/></a><br/><sub>04 / SELECTED PROJECT</sub><h3><a href="https://ramlokesh.me/#projects">University Management ↗</a></h3>Academic management system<br/><sub>C++ · OOP · File I/O</sub><br/><br/></td></tr></table>
+
+<br/>
+
+<img src="./assets/index-toolkit.svg" width="100%" alt="Engineering toolkit"/>
 
 <details><summary>Credentials / six certifications</summary>
 
@@ -33,10 +30,10 @@
 
 </details>
 
-<br/><br/>
+<br/>
 
-<img src="./assets/studio-marquee.svg" width="100%" alt="marquee"/>
+<img src="./assets/index-marquee.svg" width="100%" alt="Build deploy iterate"/>
 
-<a href="https://ramlokesh.me"><img src="./assets/studio-cta.svg" width="100%" alt="cta"/></a>
+<a href="https://ramlokesh.me"><img src="./assets/index-cta.svg" width="100%" alt="Let's build"/></a>
 
-<p align="center"><sub><a href="https://ramlokesh.me">Portfolio</a> · <a href="https://linkedin.com/in/karri-lokesh">LinkedIn</a> · <a href="mailto:karrilokesh2006@gmail.com">Email</a></sub></p>
+<p align="center"><a href="https://ramlokesh.me">Portfolio ↗</a> · <a href="https://linkedin.com/in/karri-lokesh">LinkedIn ↗</a> · <a href="mailto:karrilokesh2006@gmail.com">Email ↗</a></p>
