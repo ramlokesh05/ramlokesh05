@@ -1,83 +1,29 @@
-<div align="center">
+<a href="https://ramlokesh.me"><img src="./assets/hero-v2.svg" width="100%" alt="Ram Lokesh — Cloud and DevOps Engineer"/></a>
 
-<img src="assets/race-header.svg" width="100%" alt="Animated racing HUD — Ram Lokesh, Cloud and DevOps"/>
+<p align="center">
+<a href="https://ramlokesh.me"><img src="./assets/btn-portfolio-v2.svg" width="30%" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/karri-lokesh"><img src="./assets/btn-linkedin-v2.svg" width="30%" alt="LinkedIn"/></a>
+<a href="mailto:karrilokesh2006@gmail.com"><img src="./assets/btn-email-v2.svg" width="30%" alt="Email"/></a>
+</p>
 
-[![START ENGINE](https://img.shields.io/badge/▶_START_ENGINE-FF572D?style=for-the-badge&logoColor=white)](https://ramlokesh.me)
-[![PIT RADIO](https://img.shields.io/badge/PIT_RADIO-101318?style=for-the-badge&logo=linkedin&logoColor=58F5DD)](https://www.linkedin.com/in/ramlokesh07/)
-[![RACE CREW](https://img.shields.io/badge/RACE_CREW-101318?style=for-the-badge&logo=gmail&logoColor=FF572D)](mailto:karrilokesh2006@gmail.com)
+<img src="./assets/focus-v2.svg" width="100%" alt="Driver brief — Cloud infrastructure, CI/CD automation and Kubernetes"/>
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=700&size=20&pause=900&color=FF743C&center=true&vCenter=true&width=650&lines=LIGHTS+OUT.+LET%27S+BUILD.;CLOUD+INFRASTRUCTURE+%2F+CI%2FCD;CONTAINERS+%2F+MICROSERVICES;NEXT+STOP%3A+2027)](https://ramlokesh.me)
+<img src="./assets/race-telemetry.svg" width="100%" alt="Snapshot gauges: repositories, certifications and live projects"/>
 
-[DRIVER](#01--driver-profile) · [GARAGE](#03--project-garage) · [UPGRADES](#04--upgrade-tree) · [TROPHIES](#05--trophy-room) · [TELEMETRY](#06--live-race-feed)
+## 02 / SELECTED WORK — PROJECT GARAGE
 
-</div>
+<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-0.svg" width="100%" alt="Forkline — DevOps integration workspace, in development"/></a>
 
-## 01 / DRIVER PROFILE
+<a href="https://devopslearn.vercel.app"><img src="./assets/work-v2-1.svg" width="100%" alt="DevOps AI — AI-integrated learning portal"/></a>
 
-**Karri Phaneendra Ram Lokesh** — Computer Science Engineering student at Lovely Professional University, graduating in 2027. Focused on cloud architecture, DevOps orchestration and backend API systems.
+<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-2.svg" width="100%" alt="Expense Tracker — Finance and AI analytics"/></a>
 
-```text
-DRIVER ID     RML-05
-CLASS         CLOUD / DEVOPS
-HOME GRID     INDIA
-SEASON        2027
-STATUS        AVAILABLE FOR OPPORTUNITIES
-MISSION       BUILD RELIABLE, SCALABLE INFRASTRUCTURE
-```
+<a href="https://ramlokesh.me/#projects"><img src="./assets/work-v2-3.svg" width="100%" alt="University Management — C++ academic records engine"/></a>
 
-## 02 / DASHBOARD
+<img src="./assets/stack-v2.svg" width="100%" alt="Technical toolkit — Cloud, DevOps, programming and full stack"/>
 
-<img src="assets/race-telemetry.svg" width="100%" alt="Racing gauges: 18 repositories, 6 certifications, 4+ live projects"/>
+## 04 / TROPHY ROOM
 
-## 03 / PROJECT GARAGE
-
-| GRID | MACHINE / PROJECT | ENGINE & STATUS |
-|:--|:--|:--|
-| 01 | **[FORKLINE](https://github.com/ramlokesh05/forkline)** — DevOps integration workspace | React · TypeScript · Spring Boot · Jenkins · Docker · Prometheus · Grafana / In development |
-| 02 | **[DEVOPS AI](https://devopslearn.vercel.app)** — Interactive AI-assisted DevOps learning | React · Node · Azure · Docker · Jenkins / [Source](https://github.com/ramlokesh05/DevOps-Learning-Portal-) |
-| 03 | **EXPENSE TRACKER** — AI analytics and expense management | MERN · JWT / [Portfolio](https://ramlokesh.me) |
-| 04 | **UNIVERSITY MANAGEMENT** — Academic records engine | C++ · OOP · File I/O / [Portfolio](https://ramlokesh.me) |
-| 05 | **[AI DEADLOCK DETECTOR](https://github.com/ramlokesh05/AI-based-deadlock-Detector)** — Systems exploration | Python |
-
-<details><summary><b>▸ OPEN GARAGE / Forkline engineering notes</b></summary>
-
-- Project-scoped integrations and team access
-- Gitea / Forgejo repository activity
-- Jenkins build results and provider connection checks
-- Prometheus, Grafana and Nagios monitoring
-- Planned blue/green release controls
-
-</details>
-
-<details><summary><b>▸ OPEN GARAGE / DevOps AI features</b></summary>
-
-AI tutor, learning paths, command playground, practical labs, quizzes and progress tracking.
-
-</details>
-
-## 04 / UPGRADE TREE
-
-<details open><summary><b>⚙ ENGINE / Cloud & DevOps</b></summary><br/>
-
-![Cloud stack](https://skillicons.dev/icons?i=azure,aws,gcp,docker,kubernetes,jenkins,linux,githubactions,git,nginx,maven&perline=6)
-
-OCI · CI/CD · Microservices · Infrastructure
-
-</details>
-<details><summary><b>▸ TRANSMISSION / Backend & languages</b></summary><br/>
-
-![Backend stack](https://skillicons.dev/icons?i=cpp,c,java,python,nodejs,express,spring,ts,js&perline=6)
-
-REST APIs · JWT · Automation
-
-</details>
-<details><summary><b>▸ BODY KIT / Frontend & data</b></summary><br/>
-
-![Frontend and data stack](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css,mongodb,postgres,mysql,redis&perline=6)
-
-</details>
-
-## 05 / TROPHY ROOM
 
 | ACHIEVEMENT | ISSUER |
 |:--|:--|
@@ -88,7 +34,9 @@ REST APIs · JWT · Automation
 | 🏁 [Git & GitHub Masterclass](https://www.cipherschools.com/certificate/preview?id=684b03194f9ff73e6af313af) | Cipher Schools |
 | 🏁 [DSA in C++](https://www.cipherschools.com/certificate/preview?id=68921d7dcec61f8eee566987) | Cipher Schools |
 
-## 06 / LIVE RACE FEED
+
+## 05 / LIVE TELEMETRY
+
 
 <div align="center">
 
@@ -98,23 +46,5 @@ REST APIs · JWT · Automation
 
 </div>
 
-## 07 / RACE STRATEGY
 
-```mermaid
-flowchart LR
- A[IGNITION: Code] --> B[QUALIFY: Build]
- B --> C[PIT CHECK: Test]
- C --> D[GEAR UP: Containerize]
- D --> E[GREEN LIGHT: Deploy]
- E --> F[TELEMETRY: Monitor]
- F -. Next lap .-> A
-```
-
-<div align="center">
-
-**🏁 THE NEXT LAP IS ALWAYS FASTER.**
-
-[![FULL PORTFOLIO](https://img.shields.io/badge/ENTER_THE_CIRCUIT-FF572D?style=for-the-badge)](https://ramlokesh.me)
-[![ALL REPOS](https://img.shields.io/badge/VIEW_ALL_BUILDS-101318?style=for-the-badge&logo=github&logoColor=58F5DD)](https://github.com/ramlokesh05?tab=repositories)
-
-</div>
+<a href="https://ramlokesh.me"><img src="./assets/cta-v2.svg" width="100%" alt="Next lap. New challenge. Visit my portfolio."/></a>
