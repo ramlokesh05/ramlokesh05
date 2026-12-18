@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48"><style>
+@keyframes glide{0%,100%{transform:translate(-5px,4px) rotate(-1deg)}50%{transform:translate(6px,-8px) rotate(1deg)}}
+@keyframes ticker{to{transform:translateX(-1720px)}}
+@keyframes rail{to{stroke-dashoffset:-880}}
+@keyframes sail{50%{transform:translateX(-45px) translateY(4px)}}
+@keyframes ripple{50%{transform:translate(-50px,6px)}}
+@keyframes pulse{50%{opacity:.25}}
+@media(prefers-reduced-motion:no-preference){.device{transform-origin:300px 305px;animation:glide 7s ease-in-out infinite}.marquee{animation:ticker 30s linear infinite}.train{animation:rail 10s linear infinite}.boat{animation:sail 16s ease-in-out infinite}.break{animation:ripple 7s ease-in-out infinite}.light{animation:pulse 3s infinite}}</style><style>@keyframes flare{0%,20%{transform:translateX(-850px)}70%,100%{transform:translateX(1350px)}}@keyframes floatLight{50%{transform:translate(-36px,18px)}}@keyframes stream{to{stroke-dashoffset:-1200}}@media(prefers-reduced-motion:no-preference){.shine{animation:flare 9s ease-in-out infinite}.orb{animation:floatLight 8s ease-in-out infinite}.stream{animation:stream 5.5s linear infinite}}</style><circle cx="24" cy="24" r="22" fill="#f3f1df" fill-opacity=".77" stroke="#8b8b77" stroke-width=".8"/><g transform="translate(2 2) scale(1.1)"><g fill="none" stroke="#272620" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 17V29M12 11V13M19 29V17M19 22C19 15 28 15 28 22V29"/></g></g></svg>
