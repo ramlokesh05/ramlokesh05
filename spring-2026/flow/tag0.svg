@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230"><style>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="196" viewBox="0 0 400 230" preserveAspectRatio="none"><style>
 @keyframes glide{0%,100%{transform:translate(-5px,4px) rotate(-1deg)}50%{transform:translate(6px,-8px) rotate(1deg)}}
 @keyframes ticker{to{transform:translateX(-1720px)}}
 @keyframes rail{to{stroke-dashoffset:-880}}
