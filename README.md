@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<img src="./spring-2026/tide/heading-craft.svg?v=compact2" width="100%" alt="What I do"/>
+<img src="./spring-2026/tide/brush-craft.svg" width="100%" alt="What I do"/>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<img src="./spring-2026/tide/heading-projects.svg?v=compact2" width="100%" alt="Built, not just planned"/>
+<img src="./spring-2026/tide/brush-projects.svg" width="100%" alt="Built, not just planned"/>
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-<img src="./spring-2026/tide/heading-toolkit.svg?v=compact2" width="100%" alt="The toolkit"/>
+<img src="./spring-2026/tide/brush-toolkit.svg" width="100%" alt="The toolkit"/>
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-<img src="./spring-2026/tide/heading-credentials.svg?v=compact2" width="100%" alt="Certified by"/>
+<img src="./spring-2026/tide/brush-credentials.svg" width="100%" alt="Certified by"/>
 <a href="https://learn.microsoft.com/api/credentials/share/en-in/KarriPhaneendraRamLokesh-3916/931C28C5AE64EB9A?sharingId=85BDC3F72463BB58"><img src="./spring-2026/flow/tag0.svg" width="33.33%" alt="MICROSOFT Azure Administrator"/></a><a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=7912ADD0889956428E4AF62D9FC6CE015AAA808DB40BD79734E3CF1B088DF029"><img src="./spring-2026/flow/tag1.svg" width="33.33%" alt="ORACLE OCI Foundations"/></a><a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=964782A83E3E208B41B1173ABD3ED0AA7C2915E69925135BACB9357487747F72"><img src="./spring-2026/flow/tag2.svg" width="33.33%" alt="ORACLE OCI AI Foundations"/></a><br/>
 <a href="https://catalog-education.oracle.com/pls/certview/sharebadge?id=FA0B6C5A550EDF11857C67D88B963C70C3D80E90848E84D1987D7F6213D5475E"><img src="./spring-2026/flow/tag3.svg" width="33.33%" alt="ORACLE Data Platform"/></a><a href="https://www.cipherschools.com/certificate/preview?id=684b03194f9ff73e6af313af"><img src="./spring-2026/flow/tag4.svg" width="33.33%" alt="CIPHER SCHOOLS Git &amp; GitHub"/></a><a href="https://www.cipherschools.com/certificate/preview?id=68921d7dcec61f8eee566987"><img src="./spring-2026/flow/tag5.svg" width="33.33%" alt="CIPHER SCHOOLS DSA in C++"/></a>
 </p>
