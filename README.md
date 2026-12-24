@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://raw.githack.com/ramlokesh05/ramlokesh05/main/orbit.html"><img src="./spring-2026/tide/hero.svg" width="100%" alt="Ram Lokesh — DevOps and cloud engineering. Open interactive portfolio"/></a>
+<a href="https://raw.githack.com/ramlokesh05/ramlokesh05/main/orbit.html"><img src="./spring-2026/tide/hero-sakura.svg" width="100%" alt="Ram Lokesh — DevOps and cloud engineering. Open interactive portfolio"/></a>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-<a href="mailto:karrilokesh2006@gmail.com"><img src="./spring-2026/tide/beach.svg" width="100%" alt="Get in touch about cloud engineering and DevOps projects."/></a>
+<a href="mailto:karrilokesh2006@gmail.com"><img src="./spring-2026/tide/beach-sakura.svg" width="100%" alt="Get in touch about cloud engineering and DevOps projects."/></a>
 </p>
 
 
