@@ -7,12 +7,15 @@
 </p>
 
 <p align="center">
+<img src="./spring-2026/orbit/pair.svg" width="100%" alt="Cloud data transfers and a continuous DevOps delivery loop"/>
+</p>
+
+<p align="center">
 <a href="https://github.com/ramlokesh05/forkline"><img src="./spring-2026/orbit/project0.svg" width="50%" alt="Forkline — Blue-green deployments, Automated smoke tests, Prometheus and Grafana"/></a><a href="https://devopslearn.vercel.app"><img src="./spring-2026/orbit/project1.svg" width="50%" alt="DevOps AI — Hands-on container labs, CI/CD pipeline practice, Docker and Kubernetes"/></a><br/>
 <a href="https://ramlokesh.me/#projects"><img src="./spring-2026/orbit/project2.svg" width="50%" alt="Expense Tracker — Spending by category, Monthly budget tracking, Automated bill reminders"/></a><a href="https://ramlokesh.me/#projects"><img src="./spring-2026/orbit/project3.svg" width="50%" alt="University Management — Student records, Object-oriented C++, File-based storage"/></a>
 </p>
 
 <p align="center">
-<img src="./spring-2026/orbit/pair.svg" width="100%" alt="Cloud data transfers and a continuous DevOps delivery loop"/>
 <img src="./spring-2026/pulse/kit.svg" width="100%" alt="Cloud — AWS, Azure, GCP. DevOps — Git, GitHub Actions, Jenkins, Maven, Docker, Docker Compose, Kubernetes, Helm, Terraform, Ansible, Linux, Bash, Nginx, Prometheus, Grafana"/>
 </p>
 
